@@ -1,0 +1,24 @@
+/* Custom CSS untuk memperlengkap Tailwind CSS */
+
+/* Smooth scrolling saat navigasi diklik */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Kustomisasi scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827; /* gray-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #374151; /* gray-700 */
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f59e0b; /* amber-500 */
+}
